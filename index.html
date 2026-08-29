@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selección simple en micro:bit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <main class="contenedor">
+
+    <section class="tarjeta">
+      <h1>Selección simple en micro:bit</h1>
+      <p>
+        En esta actividad vas a repasar cómo funciona una estructura
+        <strong>SI / ENTONCES</strong> y luego responder algunas preguntas.
+      </p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>1. Identificación</h2>
+
+      <label for="nombre">Nombre y apellido</label>
+      <input
+        type="text"
+        id="nombre"
+        placeholder="Escribí tu nombre y apellido"
+      />
+    </section>
+
+    <section class="tarjeta">
+      <h2>2. Material teórico</h2>
+
+      <p>
+        Una <strong>selección simple</strong> permite que un programa realice una acción
+        solamente cuando se cumple una condición.
+      </p>
+
+      <div class="destacado">
+        SI se cumple una condición, ENTONCES se realiza una acción.
+      </div>
+
+      <p>
+        Una <strong>condición lógica</strong> puede resultar verdadera o falsa.
+      </p>
+
+      <p>
+        Por ejemplo:
+      </p>
+
+      <div class="ejemplo">
+        Si la temperatura es mayor que 25 °C, entonces la micro:bit muestra un sol.
+      </div>
+
+      <p>En este ejemplo:</p>
+
+      <ul>
+        <li><strong>Dato:</strong> temperatura.</li>
+        <li><strong>Comparación:</strong> mayor que 25.</li>
+        <li><strong>Condición:</strong> temperatura &gt; 25.</li>
+        <li><strong>Acción:</strong> mostrar un sol.</li>
+      </ul>
+
+      <p>
+        Si la temperatura es 30 °C, la condición es verdadera y la acción se ejecuta.
+        Si la temperatura es 20 °C, la condición es falsa y la acción no se ejecuta.
+      </p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>3. Preguntas</h2>
+
+      <form id="formulario">
+
+        <!-- PREGUNTA 1 -->
+        <div class="pregunta" data-pregunta="1">
+          <h3>Pregunta 1</h3>
+
+          <p>
+            En una estructura SI / ENTONCES, la acción se ejecuta siempre.
+          </p>
+
+          <label>
+            <input type="radio" name="p1" value="verdadero" />
+            Verdadero
+          </label>
+
+          <label>
+            <input type="radio" name="p1" value="falso" />
+            Falso
+          </label>
+
+          <button type="button" class="btn-responder" data-numero="1">
+            Comprobar respuesta
+          </button>
+
+          <div id="feedback1" class="feedback"></div>
+
+          <div id="reflexion1" class="reflexion oculto">
+            <label for="texto1">
+              Explicá con tus palabras qué comprendiste después de leer la devolución:
+            </label>
+
+            <textarea
+              id="texto1"
+              rows="4"
+              placeholder="Escribí aquí tu explicación"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- PREGUNTA 2 -->
+        <div class="pregunta" data-pregunta="2">
+          <h3>Pregunta 2</h3>
+
+          <p>
+            La expresión <strong>temperatura &gt; 25</strong> puede resultar verdadera
+            o falsa según el valor de temperatura.
+          </p>
+
+          <label>
+            <input type="radio" name="p2" value="verdadero" />
+            Verdadero
+          </label>
+
+          <label>
+            <input type="radio" name="p2" value="falso" />
+            Falso
+          </label>
+
+          <button type="button" class="btn-responder" data-numero="2">
+            Comprobar respuesta
+          </button>
+
+          <div id="feedback2" class="feedback"></div>
+
+          <div id="reflexion2" class="reflexion oculto">
+            <label for="texto2">
+              Explicá con tus palabras qué comprendiste después de leer la devolución:
+            </label>
+
+            <textarea
+              id="texto2"
+              rows="4"
+              placeholder="Escribí aquí tu explicación"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- PREGUNTA 3 -->
+        <div class="pregunta" data-pregunta="3">
+          <h3>Pregunta 3</h3>
+
+          <p>
+            En el programa:
+            <strong>
+              “Si la temperatura es mayor que 25 °C, mostrar un sol”
+            </strong>,
+            ¿cuál es la condición?
+          </p>
+
+          <label>
+            <input type="radio" name="p3" value="a" />
+            A. Mostrar un sol
+          </label>
+
+          <label>
+            <input type="radio" name="p3" value="b" />
+            B. Temperatura &gt; 25 °C
+          </label>
+
+          <label>
+            <input type="radio" name="p3" value="c" />
+            C. Para siempre
+          </label>
+
+          <label>
+            <input type="radio" name="p3" value="d" />
+            D. Temperatura
+          </label>
+
+          <button type="button" class="btn-responder" data-numero="3">
+            Comprobar respuesta
+          </button>
+
+          <div id="feedback3" class="feedback"></div>
+
+          <div id="reflexion3" class="reflexion oculto">
+            <label for="texto3">
+              Explicá con tus palabras qué comprendiste después de leer la devolución:
+            </label>
+
+            <textarea
+              id="texto3"
+              rows="4"
+              placeholder="Escribí aquí tu explicación"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- PREGUNTA 4 -->
+        <div class="pregunta" data-pregunta="4">
+          <h3>Pregunta 4</h3>
+
+          <p>
+            Si la temperatura vale 20 °C y la condición es
+            <strong>temperatura &gt; 25</strong>, ¿qué ocurre?
+          </p>
+
+          <label>
+            <input type="radio" name="p4" value="a" />
+            A. Se muestra el sol
+          </label>
+
+          <label>
+            <input type="radio" name="p4" value="b" />
+            B. La condición es verdadera
+          </label>
+
+          <label>
+            <input type="radio" name="p4" value="c" />
+            C. La acción no se ejecuta
+          </label>
+
+          <label>
+            <input type="radio" name="p4" value="d" />
+            D. El programa se detiene
+          </label>
+
+          <button type="button" class="btn-responder" data-numero="4">
+            Comprobar respuesta
+          </button>
+
+          <div id="feedback4" class="feedback"></div>
+
+          <div id="reflexion4" class="reflexion oculto">
+            <label for="texto4">
+              Explicá con tus palabras qué comprendiste después de leer la devolución:
+            </label>
+
+            <textarea
+              id="texto4"
+              rows="4"
+              placeholder="Escribí aquí tu explicación"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- PREGUNTA 5 -->
+        <div class="pregunta" data-pregunta="5">
+          <h3>Pregunta 5</h3>
+
+          <p>
+            Queremos que la micro:bit muestre una luna cuando el nivel de luz sea menor
+            que 50. ¿Cuál representa correctamente la selección simple?
+          </p>
+
+          <label>
+            <input type="radio" name="p5" value="a" />
+            A. SI luz &gt; 50 → mostrar luna
+          </label>
+
+          <label>
+            <input type="radio" name="p5" value="b" />
+            B. SI luz &lt; 50 → mostrar luna
+          </label>
+
+          <label>
+            <input type="radio" name="p5" value="c" />
+            C. SI mostrar luna → luz &lt; 50
+          </label>
+
+          <label>
+            <input type="radio" name="p5" value="d" />
+            D. SI luz = 50 → apagar
+          </label>
+
+          <button type="button" class="btn-responder" data-numero="5">
+            Comprobar respuesta
+          </button>
+
+          <div id="feedback5" class="feedback"></div>
+
+          <div id="reflexion5" class="reflexion oculto">
+            <label for="texto5">
+              Explicá con tus palabras qué comprendiste después de leer la devolución:
+            </label>
+
+            <textarea
+              id="texto5"
+              rows="4"
+              placeholder="Escribí aquí tu explicación"
+            ></textarea>
+          </div>
+        </div>
+
+        <button type="submit" id="btnFinalizar">
+          Finalizar actividad
+        </button>
+
+      </form>
+    </section>
+
+    <section id="resultadoFinal" class="tarjeta oculto">
+      <h2>Actividad finalizada</h2>
+      <p id="mensajeFinal"></p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
